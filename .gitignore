@@ -1,0 +1,38 @@
+# ===== ENV FILES =====
+.env
+.env.local
+.env.development
+.env.production
+
+# ===== NODE =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== BUILD OUTPUT =====
+dist/
+build/
+
+# ===== FRONTEND =====
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# ===== BACKEND =====
+backend/node_modules/
+
+# ===== OS FILES =====
+.DS_Store
+Thumbs.db
+
+# ===== EDITOR =====
+.vscode/
+.idea/
+
+# ===== LOGS =====
+logs/
+*.log
+
+# ===== CACHE =====
+.cache/
